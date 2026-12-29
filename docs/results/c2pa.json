@@ -1,0 +1,149 @@
+{
+ "n": 1000,
+ "sign_ms_per_image": 75.13,
+ "methods": {
+  "advprov-s0": {
+   "clean": {
+    "manifest_recovery": 0.993,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.077
+   },
+   "jpeg50": {
+    "manifest_recovery": 0.934,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.052
+   },
+   "plat_instagram": {
+    "manifest_recovery": 0.933,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.051
+   },
+   "plat_whatsapp": {
+    "manifest_recovery": 0.952,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.071
+   },
+   "vae_sdxl": {
+    "manifest_recovery": 0.327,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.045
+   },
+   "taesd": {
+    "manifest_recovery": 0.089,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.036
+   },
+   "cheng_q3": {
+    "manifest_recovery": 0.25,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.057
+   },
+   "comp_whatsapp_vae_sdxl": {
+    "manifest_recovery": 0.309,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.071
+   },
+   "diff_025": {
+    "manifest_recovery": 0.117,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.054
+   }
+  },
+  "control-s0": {
+   "clean": {
+    "manifest_recovery": 1.0,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.063
+   },
+   "jpeg50": {
+    "manifest_recovery": 0.998,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.058
+   },
+   "plat_instagram": {
+    "manifest_recovery": 1.0,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.054
+   },
+   "plat_whatsapp": {
+    "manifest_recovery": 1.0,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.045
+   },
+   "vae_sdxl": {
+    "manifest_recovery": 0.048,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.051
+   },
+   "taesd": {
+    "manifest_recovery": 0.0,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.059
+   },
+   "cheng_q3": {
+    "manifest_recovery": 0.005,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.048
+   },
+   "comp_whatsapp_vae_sdxl": {
+    "manifest_recovery": 0.068,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.066
+   },
+   "diff_025": {
+    "manifest_recovery": 0.168,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.054
+   }
+  },
+  "p1v2-s0": {
+   "clean": {
+    "manifest_recovery": 1.0,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.053
+   },
+   "jpeg50": {
+    "manifest_recovery": 0.997,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.059
+   },
+   "plat_instagram": {
+    "manifest_recovery": 1.0,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.068
+   },
+   "plat_whatsapp": {
+    "manifest_recovery": 0.999,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.056
+   },
+   "vae_sdxl": {
+    "manifest_recovery": 0.045,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.056
+   },
+   "taesd": {
+    "manifest_recovery": 0.0,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.056
+   },
+   "cheng_q3": {
+    "manifest_recovery": 0.001,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.056
+   },
+   "comp_whatsapp_vae_sdxl": {
+    "manifest_recovery": 0.057,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.051
+   },
+   "diff_025": {
+    "manifest_recovery": 0.128,
+    "false_binding": 0.0,
+    "neg_syntactically_valid_id": 0.054
+   }
+  }
+ },
+ "resolve_ms": 0.486,
+ "example_validation_state": "Valid"
+}

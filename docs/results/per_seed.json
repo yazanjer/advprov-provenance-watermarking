@@ -1,0 +1,3800 @@
+{
+ "coco/no_platform-s0": {
+  "clean": {
+   "abl-s0": 0.869
+  },
+  "jpeg90": {
+   "abl-s0": 0.851
+  },
+  "jpeg70": {
+   "abl-s0": 0.823
+  },
+  "jpeg50": {
+   "abl-s0": 0.812
+  },
+  "jpeg30": {
+   "abl-s0": 0.773
+  },
+  "webp50": {
+   "abl-s0": 0.857
+  },
+  "blur1": {
+   "abl-s0": 0.962
+  },
+  "noise02": {
+   "abl-s0": 0.835
+  },
+  "resize05": {
+   "abl-s0": 0.74
+  },
+  "plat_instagram": {
+   "abl-s0": 0.794
+  },
+  "plat_twitter": {
+   "abl-s0": 0.846
+  },
+  "plat_whatsapp": {
+   "abl-s0": 0.847
+  },
+  "plat_facebook": {
+   "abl-s0": 0.82
+  },
+  "plat_telegram": {
+   "abl-s0": 0.805
+  },
+  "vae_seen": {
+   "abl-s0": 0.275
+  },
+  "vae_sdxl": {
+   "abl-s0": 0.299
+  },
+  "vae_ema": {
+   "abl-s0": 0.221
+  },
+  "taesd": {
+   "abl-s0": 0.103
+  },
+  "bmshj_q3": {
+   "abl-s0": 0.038
+  },
+  "bmshj_q1": {
+   "abl-s0": 0.0
+  },
+  "cheng_q3": {
+   "abl-s0": 0.11
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s0": 0.283
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s0": 0.438
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s0": 0.307
+  },
+  "adapt_32": {
+   "abl-s0": 0.0
+  }
+ },
+ "coco/no_remover-s0": {
+  "clean": {
+   "abl-s0": 0.984
+  },
+  "jpeg90": {
+   "abl-s0": 0.968
+  },
+  "jpeg70": {
+   "abl-s0": 0.948
+  },
+  "jpeg50": {
+   "abl-s0": 0.944
+  },
+  "jpeg30": {
+   "abl-s0": 0.933
+  },
+  "webp50": {
+   "abl-s0": 0.951
+  },
+  "blur1": {
+   "abl-s0": 0.994
+  },
+  "noise02": {
+   "abl-s0": 0.984
+  },
+  "resize05": {
+   "abl-s0": 0.929
+  },
+  "plat_instagram": {
+   "abl-s0": 0.94
+  },
+  "plat_twitter": {
+   "abl-s0": 0.961
+  },
+  "plat_whatsapp": {
+   "abl-s0": 0.955
+  },
+  "plat_facebook": {
+   "abl-s0": 0.949
+  },
+  "plat_telegram": {
+   "abl-s0": 0.945
+  },
+  "vae_seen": {
+   "abl-s0": 0.335
+  },
+  "vae_sdxl": {
+   "abl-s0": 0.383
+  },
+  "vae_ema": {
+   "abl-s0": 0.309
+  },
+  "taesd": {
+   "abl-s0": 0.113
+  },
+  "bmshj_q3": {
+   "abl-s0": 0.137
+  },
+  "bmshj_q1": {
+   "abl-s0": 0.0
+  },
+  "cheng_q3": {
+   "abl-s0": 0.32
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s0": 0.358
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s0": 0.601
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s0": 0.386
+  },
+  "adapt_32": {
+   "abl-s0": 0.0
+  }
+ },
+ "coco/no_vae-s0": {
+  "clean": {
+   "abl-s0": 0.998
+  },
+  "jpeg90": {
+   "abl-s0": 0.994
+  },
+  "jpeg70": {
+   "abl-s0": 0.987
+  },
+  "jpeg50": {
+   "abl-s0": 0.922
+  },
+  "jpeg30": {
+   "abl-s0": 0.514
+  },
+  "webp50": {
+   "abl-s0": 0.787
+  },
+  "blur1": {
+   "abl-s0": 0.761
+  },
+  "noise02": {
+   "abl-s0": 0.997
+  },
+  "resize05": {
+   "abl-s0": 0.292
+  },
+  "plat_instagram": {
+   "abl-s0": 0.99
+  },
+  "plat_twitter": {
+   "abl-s0": 0.995
+  },
+  "plat_whatsapp": {
+   "abl-s0": 0.991
+  },
+  "plat_facebook": {
+   "abl-s0": 0.983
+  },
+  "plat_telegram": {
+   "abl-s0": 0.991
+  },
+  "vae_seen": {
+   "abl-s0": 0.0
+  },
+  "vae_sdxl": {
+   "abl-s0": 0.0
+  },
+  "vae_ema": {
+   "abl-s0": 0.0
+  },
+  "taesd": {
+   "abl-s0": 0.0
+  },
+  "bmshj_q3": {
+   "abl-s0": 0.0
+  },
+  "bmshj_q1": {
+   "abl-s0": 0.0
+  },
+  "cheng_q3": {
+   "abl-s0": 0.002
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s0": 0.0
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s0": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s0": 0.0
+  },
+  "adapt_32": {
+   "abl-s0": 0.0
+  }
+ },
+ "div2k/no_platform-s0": {
+  "clean": {
+   "abl-s0": 0.919
+  },
+  "jpeg90": {
+   "abl-s0": 0.892
+  },
+  "jpeg70": {
+   "abl-s0": 0.881
+  },
+  "jpeg50": {
+   "abl-s0": 0.868
+  },
+  "jpeg30": {
+   "abl-s0": 0.865
+  },
+  "webp50": {
+   "abl-s0": 0.892
+  },
+  "blur1": {
+   "abl-s0": 0.964
+  },
+  "noise02": {
+   "abl-s0": 0.915
+  },
+  "resize05": {
+   "abl-s0": 0.867
+  },
+  "plat_instagram": {
+   "abl-s0": 0.862
+  },
+  "plat_twitter": {
+   "abl-s0": 0.887
+  },
+  "plat_whatsapp": {
+   "abl-s0": 0.884
+  },
+  "plat_facebook": {
+   "abl-s0": 0.873
+  },
+  "plat_telegram": {
+   "abl-s0": 0.863
+  },
+  "vae_seen": {
+   "abl-s0": 0.643
+  },
+  "vae_sdxl": {
+   "abl-s0": 0.649
+  },
+  "vae_ema": {
+   "abl-s0": 0.607
+  },
+  "taesd": {
+   "abl-s0": 0.463
+  },
+  "bmshj_q3": {
+   "abl-s0": 0.099
+  },
+  "bmshj_q1": {
+   "abl-s0": 0.0
+  },
+  "cheng_q3": {
+   "abl-s0": 0.225
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s0": 0.641
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s0": 0.652
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s0": 0.648
+  }
+ },
+ "div2k/no_remover-s0": {
+  "clean": {
+   "abl-s0": 0.979
+  },
+  "jpeg90": {
+   "abl-s0": 0.958
+  },
+  "jpeg70": {
+   "abl-s0": 0.947
+  },
+  "jpeg50": {
+   "abl-s0": 0.945
+  },
+  "jpeg30": {
+   "abl-s0": 0.939
+  },
+  "webp50": {
+   "abl-s0": 0.946
+  },
+  "blur1": {
+   "abl-s0": 0.988
+  },
+  "noise02": {
+   "abl-s0": 0.979
+  },
+  "resize05": {
+   "abl-s0": 0.947
+  },
+  "plat_instagram": {
+   "abl-s0": 0.944
+  },
+  "plat_twitter": {
+   "abl-s0": 0.956
+  },
+  "plat_whatsapp": {
+   "abl-s0": 0.952
+  },
+  "plat_facebook": {
+   "abl-s0": 0.95
+  },
+  "plat_telegram": {
+   "abl-s0": 0.947
+  },
+  "vae_seen": {
+   "abl-s0": 0.698
+  },
+  "vae_sdxl": {
+   "abl-s0": 0.696
+  },
+  "vae_ema": {
+   "abl-s0": 0.681
+  },
+  "taesd": {
+   "abl-s0": 0.49
+  },
+  "bmshj_q3": {
+   "abl-s0": 0.422
+  },
+  "bmshj_q1": {
+   "abl-s0": 0.0
+  },
+  "cheng_q3": {
+   "abl-s0": 0.444
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s0": 0.686
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s0": 0.778
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s0": 0.709
+  }
+ },
+ "div2k/no_vae-s0": {
+  "clean": {
+   "abl-s0": 0.992
+  },
+  "jpeg90": {
+   "abl-s0": 0.987
+  },
+  "jpeg70": {
+   "abl-s0": 0.979
+  },
+  "jpeg50": {
+   "abl-s0": 0.923
+  },
+  "jpeg30": {
+   "abl-s0": 0.603
+  },
+  "webp50": {
+   "abl-s0": 0.618
+  },
+  "blur1": {
+   "abl-s0": 0.882
+  },
+  "noise02": {
+   "abl-s0": 0.993
+  },
+  "resize05": {
+   "abl-s0": 0.638
+  },
+  "plat_instagram": {
+   "abl-s0": 0.979
+  },
+  "plat_twitter": {
+   "abl-s0": 0.988
+  },
+  "plat_whatsapp": {
+   "abl-s0": 0.984
+  },
+  "plat_facebook": {
+   "abl-s0": 0.97
+  },
+  "plat_telegram": {
+   "abl-s0": 0.984
+  },
+  "vae_seen": {
+   "abl-s0": 0.001
+  },
+  "vae_sdxl": {
+   "abl-s0": 0.003
+  },
+  "vae_ema": {
+   "abl-s0": 0.001
+  },
+  "taesd": {
+   "abl-s0": 0.0
+  },
+  "bmshj_q3": {
+   "abl-s0": 0.002
+  },
+  "bmshj_q1": {
+   "abl-s0": 0.0
+  },
+  "cheng_q3": {
+   "abl-s0": 0.016
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s0": 0.001
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s0": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s0": 0.002
+  }
+ },
+ "coco/no_platform-s1": {
+  "clean": {
+   "abl-s1": 0.981
+  },
+  "jpeg90": {
+   "abl-s1": 0.975
+  },
+  "jpeg70": {
+   "abl-s1": 0.961
+  },
+  "jpeg50": {
+   "abl-s1": 0.952
+  },
+  "jpeg30": {
+   "abl-s1": 0.937
+  },
+  "webp50": {
+   "abl-s1": 0.966
+  },
+  "blur1": {
+   "abl-s1": 0.982
+  },
+  "noise02": {
+   "abl-s1": 0.981
+  },
+  "resize05": {
+   "abl-s1": 0.723
+  },
+  "plat_instagram": {
+   "abl-s1": 0.952
+  },
+  "plat_twitter": {
+   "abl-s1": 0.97
+  },
+  "plat_whatsapp": {
+   "abl-s1": 0.972
+  },
+  "plat_facebook": {
+   "abl-s1": 0.966
+  },
+  "plat_telegram": {
+   "abl-s1": 0.958
+  },
+  "vae_seen": {
+   "abl-s1": 0.331
+  },
+  "vae_sdxl": {
+   "abl-s1": 0.34
+  },
+  "vae_ema": {
+   "abl-s1": 0.297
+  },
+  "taesd": {
+   "abl-s1": 0.125
+  },
+  "bmshj_q3": {
+   "abl-s1": 0.02
+  },
+  "bmshj_q1": {
+   "abl-s1": 0.0
+  },
+  "cheng_q3": {
+   "abl-s1": 0.091
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s1": 0.313
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s1": 0.413
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s1": 0.366
+  },
+  "adapt_32": {
+   "abl-s1": 0.0
+  }
+ },
+ "coco/no_remover-s1": {
+  "clean": {
+   "abl-s1": 0.995
+  },
+  "jpeg90": {
+   "abl-s1": 0.989
+  },
+  "jpeg70": {
+   "abl-s1": 0.991
+  },
+  "jpeg50": {
+   "abl-s1": 0.988
+  },
+  "jpeg30": {
+   "abl-s1": 0.986
+  },
+  "webp50": {
+   "abl-s1": 0.989
+  },
+  "blur1": {
+   "abl-s1": 0.993
+  },
+  "noise02": {
+   "abl-s1": 0.994
+  },
+  "resize05": {
+   "abl-s1": 0.828
+  },
+  "plat_instagram": {
+   "abl-s1": 0.989
+  },
+  "plat_twitter": {
+   "abl-s1": 0.992
+  },
+  "plat_whatsapp": {
+   "abl-s1": 0.989
+  },
+  "plat_facebook": {
+   "abl-s1": 0.989
+  },
+  "plat_telegram": {
+   "abl-s1": 0.988
+  },
+  "vae_seen": {
+   "abl-s1": 0.353
+  },
+  "vae_sdxl": {
+   "abl-s1": 0.379
+  },
+  "vae_ema": {
+   "abl-s1": 0.339
+  },
+  "taesd": {
+   "abl-s1": 0.121
+  },
+  "bmshj_q3": {
+   "abl-s1": 0.1
+  },
+  "bmshj_q1": {
+   "abl-s1": 0.0
+  },
+  "cheng_q3": {
+   "abl-s1": 0.363
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s1": 0.353
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s1": 0.661
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s1": 0.396
+  },
+  "adapt_32": {
+   "abl-s1": 0.0
+  }
+ },
+ "coco/no_vae-s1": {
+  "clean": {
+   "abl-s1": 0.979
+  },
+  "jpeg90": {
+   "abl-s1": 0.987
+  },
+  "jpeg70": {
+   "abl-s1": 0.978
+  },
+  "jpeg50": {
+   "abl-s1": 0.967
+  },
+  "jpeg30": {
+   "abl-s1": 0.964
+  },
+  "webp50": {
+   "abl-s1": 0.963
+  },
+  "blur1": {
+   "abl-s1": 0.975
+  },
+  "noise02": {
+   "abl-s1": 0.968
+  },
+  "resize05": {
+   "abl-s1": 0.946
+  },
+  "plat_instagram": {
+   "abl-s1": 0.981
+  },
+  "plat_twitter": {
+   "abl-s1": 0.987
+  },
+  "plat_whatsapp": {
+   "abl-s1": 0.986
+  },
+  "plat_facebook": {
+   "abl-s1": 0.986
+  },
+  "plat_telegram": {
+   "abl-s1": 0.981
+  },
+  "vae_seen": {
+   "abl-s1": 0.002
+  },
+  "vae_sdxl": {
+   "abl-s1": 0.014
+  },
+  "vae_ema": {
+   "abl-s1": 0.001
+  },
+  "taesd": {
+   "abl-s1": 0.0
+  },
+  "bmshj_q3": {
+   "abl-s1": 0.001
+  },
+  "bmshj_q1": {
+   "abl-s1": 0.0
+  },
+  "cheng_q3": {
+   "abl-s1": 0.005
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s1": 0.014
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s1": 0.129
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s1": 0.015
+  },
+  "adapt_32": {
+   "abl-s1": 0.001
+  }
+ },
+ "div2k/no_platform-s1": {
+  "clean": {
+   "abl-s1": 0.965
+  },
+  "jpeg90": {
+   "abl-s1": 0.961
+  },
+  "jpeg70": {
+   "abl-s1": 0.953
+  },
+  "jpeg50": {
+   "abl-s1": 0.95
+  },
+  "jpeg30": {
+   "abl-s1": 0.932
+  },
+  "webp50": {
+   "abl-s1": 0.956
+  },
+  "blur1": {
+   "abl-s1": 0.981
+  },
+  "noise02": {
+   "abl-s1": 0.968
+  },
+  "resize05": {
+   "abl-s1": 0.839
+  },
+  "plat_instagram": {
+   "abl-s1": 0.948
+  },
+  "plat_twitter": {
+   "abl-s1": 0.956
+  },
+  "plat_whatsapp": {
+   "abl-s1": 0.955
+  },
+  "plat_facebook": {
+   "abl-s1": 0.954
+  },
+  "plat_telegram": {
+   "abl-s1": 0.95
+  },
+  "vae_seen": {
+   "abl-s1": 0.702
+  },
+  "vae_sdxl": {
+   "abl-s1": 0.684
+  },
+  "vae_ema": {
+   "abl-s1": 0.685
+  },
+  "taesd": {
+   "abl-s1": 0.51
+  },
+  "bmshj_q3": {
+   "abl-s1": 0.02
+  },
+  "bmshj_q1": {
+   "abl-s1": 0.0
+  },
+  "cheng_q3": {
+   "abl-s1": 0.118
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s1": 0.672
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s1": 0.613
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s1": 0.704
+  }
+ },
+ "div2k/no_remover-s1": {
+  "clean": {
+   "abl-s1": 0.987
+  },
+  "jpeg90": {
+   "abl-s1": 0.982
+  },
+  "jpeg70": {
+   "abl-s1": 0.977
+  },
+  "jpeg50": {
+   "abl-s1": 0.976
+  },
+  "jpeg30": {
+   "abl-s1": 0.968
+  },
+  "webp50": {
+   "abl-s1": 0.98
+  },
+  "blur1": {
+   "abl-s1": 0.991
+  },
+  "noise02": {
+   "abl-s1": 0.989
+  },
+  "resize05": {
+   "abl-s1": 0.884
+  },
+  "plat_instagram": {
+   "abl-s1": 0.977
+  },
+  "plat_twitter": {
+   "abl-s1": 0.979
+  },
+  "plat_whatsapp": {
+   "abl-s1": 0.981
+  },
+  "plat_facebook": {
+   "abl-s1": 0.979
+  },
+  "plat_telegram": {
+   "abl-s1": 0.975
+  },
+  "vae_seen": {
+   "abl-s1": 0.705
+  },
+  "vae_sdxl": {
+   "abl-s1": 0.702
+  },
+  "vae_ema": {
+   "abl-s1": 0.693
+  },
+  "taesd": {
+   "abl-s1": 0.494
+  },
+  "bmshj_q3": {
+   "abl-s1": 0.235
+  },
+  "bmshj_q1": {
+   "abl-s1": 0.0
+  },
+  "cheng_q3": {
+   "abl-s1": 0.464
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s1": 0.688
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s1": 0.788
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s1": 0.715
+  }
+ },
+ "div2k/no_vae-s1": {
+  "clean": {
+   "abl-s1": 0.976
+  },
+  "jpeg90": {
+   "abl-s1": 0.982
+  },
+  "jpeg70": {
+   "abl-s1": 0.976
+  },
+  "jpeg50": {
+   "abl-s1": 0.969
+  },
+  "jpeg30": {
+   "abl-s1": 0.957
+  },
+  "webp50": {
+   "abl-s1": 0.955
+  },
+  "blur1": {
+   "abl-s1": 0.974
+  },
+  "noise02": {
+   "abl-s1": 0.975
+  },
+  "resize05": {
+   "abl-s1": 0.962
+  },
+  "plat_instagram": {
+   "abl-s1": 0.977
+  },
+  "plat_twitter": {
+   "abl-s1": 0.981
+  },
+  "plat_whatsapp": {
+   "abl-s1": 0.983
+  },
+  "plat_facebook": {
+   "abl-s1": 0.981
+  },
+  "plat_telegram": {
+   "abl-s1": 0.975
+  },
+  "vae_seen": {
+   "abl-s1": 0.119
+  },
+  "vae_sdxl": {
+   "abl-s1": 0.236
+  },
+  "vae_ema": {
+   "abl-s1": 0.113
+  },
+  "taesd": {
+   "abl-s1": 0.001
+  },
+  "bmshj_q3": {
+   "abl-s1": 0.001
+  },
+  "bmshj_q1": {
+   "abl-s1": 0.0
+  },
+  "cheng_q3": {
+   "abl-s1": 0.009
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s1": 0.219
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s1": 0.246
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s1": 0.261
+  }
+ },
+ "coco/no_platform-s2": {
+  "clean": {
+   "abl-s2": 0.24
+  },
+  "jpeg90": {
+   "abl-s2": 0.389
+  },
+  "jpeg70": {
+   "abl-s2": 0.628
+  },
+  "jpeg50": {
+   "abl-s2": 0.746
+  },
+  "jpeg30": {
+   "abl-s2": 0.382
+  },
+  "webp50": {
+   "abl-s2": 0.62
+  },
+  "blur1": {
+   "abl-s2": 0.924
+  },
+  "noise02": {
+   "abl-s2": 0.244
+  },
+  "resize05": {
+   "abl-s2": 0.622
+  },
+  "plat_instagram": {
+   "abl-s2": 0.466
+  },
+  "plat_twitter": {
+   "abl-s2": 0.459
+  },
+  "plat_whatsapp": {
+   "abl-s2": 0.578
+  },
+  "plat_facebook": {
+   "abl-s2": 0.63
+  },
+  "plat_telegram": {
+   "abl-s2": 0.403
+  },
+  "vae_seen": {
+   "abl-s2": 0.163
+  },
+  "vae_sdxl": {
+   "abl-s2": 0.136
+  },
+  "vae_ema": {
+   "abl-s2": 0.161
+  },
+  "taesd": {
+   "abl-s2": 0.033
+  },
+  "bmshj_q3": {
+   "abl-s2": 0.0
+  },
+  "bmshj_q1": {
+   "abl-s2": 0.0
+  },
+  "cheng_q3": {
+   "abl-s2": 0.001
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s2": 0.07
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s2": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s2": 0.13
+  },
+  "adapt_32": {
+   "abl-s2": 0.0
+  }
+ },
+ "coco/no_remover-s2": {
+  "clean": {
+   "abl-s2": 1.0
+  },
+  "jpeg90": {
+   "abl-s2": 0.995
+  },
+  "jpeg70": {
+   "abl-s2": 0.992
+  },
+  "jpeg50": {
+   "abl-s2": 0.967
+  },
+  "jpeg30": {
+   "abl-s2": 0.515
+  },
+  "webp50": {
+   "abl-s2": 0.976
+  },
+  "blur1": {
+   "abl-s2": 0.998
+  },
+  "noise02": {
+   "abl-s2": 1.0
+  },
+  "resize05": {
+   "abl-s2": 0.707
+  },
+  "plat_instagram": {
+   "abl-s2": 0.993
+  },
+  "plat_twitter": {
+   "abl-s2": 0.994
+  },
+  "plat_whatsapp": {
+   "abl-s2": 0.992
+  },
+  "plat_facebook": {
+   "abl-s2": 0.991
+  },
+  "plat_telegram": {
+   "abl-s2": 0.993
+  },
+  "vae_seen": {
+   "abl-s2": 0.046
+  },
+  "vae_sdxl": {
+   "abl-s2": 0.048
+  },
+  "vae_ema": {
+   "abl-s2": 0.054
+  },
+  "taesd": {
+   "abl-s2": 0.008
+  },
+  "bmshj_q3": {
+   "abl-s2": 0.0
+  },
+  "bmshj_q1": {
+   "abl-s2": 0.0
+  },
+  "cheng_q3": {
+   "abl-s2": 0.0
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s2": 0.018
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s2": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s2": 0.045
+  },
+  "adapt_32": {
+   "abl-s2": 0.0
+  }
+ },
+ "coco/no_vae-s2": {
+  "clean": {
+   "abl-s2": 1.0
+  },
+  "jpeg90": {
+   "abl-s2": 1.0
+  },
+  "jpeg70": {
+   "abl-s2": 1.0
+  },
+  "jpeg50": {
+   "abl-s2": 0.985
+  },
+  "jpeg30": {
+   "abl-s2": 0.691
+  },
+  "webp50": {
+   "abl-s2": 0.993
+  },
+  "blur1": {
+   "abl-s2": 0.955
+  },
+  "noise02": {
+   "abl-s2": 1.0
+  },
+  "resize05": {
+   "abl-s2": 0.388
+  },
+  "plat_instagram": {
+   "abl-s2": 0.998
+  },
+  "plat_twitter": {
+   "abl-s2": 0.999
+  },
+  "plat_whatsapp": {
+   "abl-s2": 1.0
+  },
+  "plat_facebook": {
+   "abl-s2": 0.998
+  },
+  "plat_telegram": {
+   "abl-s2": 1.0
+  },
+  "vae_seen": {
+   "abl-s2": 0.0
+  },
+  "vae_sdxl": {
+   "abl-s2": 0.0
+  },
+  "vae_ema": {
+   "abl-s2": 0.0
+  },
+  "taesd": {
+   "abl-s2": 0.0
+  },
+  "bmshj_q3": {
+   "abl-s2": 0.0
+  },
+  "bmshj_q1": {
+   "abl-s2": 0.0
+  },
+  "cheng_q3": {
+   "abl-s2": 0.001
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s2": 0.0
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s2": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s2": 0.0
+  },
+  "adapt_32": {
+   "abl-s2": 0.003
+  }
+ },
+ "div2k/no_platform-s2": {
+  "clean": {
+   "abl-s2": 0.232
+  },
+  "jpeg90": {
+   "abl-s2": 0.391
+  },
+  "jpeg70": {
+   "abl-s2": 0.654
+  },
+  "jpeg50": {
+   "abl-s2": 0.818
+  },
+  "jpeg30": {
+   "abl-s2": 0.358
+  },
+  "webp50": {
+   "abl-s2": 0.708
+  },
+  "blur1": {
+   "abl-s2": 0.914
+  },
+  "noise02": {
+   "abl-s2": 0.23
+  },
+  "resize05": {
+   "abl-s2": 0.733
+  },
+  "plat_instagram": {
+   "abl-s2": 0.49
+  },
+  "plat_twitter": {
+   "abl-s2": 0.472
+  },
+  "plat_whatsapp": {
+   "abl-s2": 0.598
+  },
+  "plat_facebook": {
+   "abl-s2": 0.649
+  },
+  "plat_telegram": {
+   "abl-s2": 0.437
+  },
+  "vae_seen": {
+   "abl-s2": 0.452
+  },
+  "vae_sdxl": {
+   "abl-s2": 0.481
+  },
+  "vae_ema": {
+   "abl-s2": 0.513
+  },
+  "taesd": {
+   "abl-s2": 0.207
+  },
+  "bmshj_q3": {
+   "abl-s2": 0.0
+  },
+  "bmshj_q1": {
+   "abl-s2": 0.0
+  },
+  "cheng_q3": {
+   "abl-s2": 0.004
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s2": 0.385
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s2": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s2": 0.47
+  }
+ },
+ "div2k/no_remover-s2": {
+  "clean": {
+   "abl-s2": 1.0
+  },
+  "jpeg90": {
+   "abl-s2": 0.994
+  },
+  "jpeg70": {
+   "abl-s2": 0.987
+  },
+  "jpeg50": {
+   "abl-s2": 0.954
+  },
+  "jpeg30": {
+   "abl-s2": 0.416
+  },
+  "webp50": {
+   "abl-s2": 0.964
+  },
+  "blur1": {
+   "abl-s2": 0.997
+  },
+  "noise02": {
+   "abl-s2": 1.0
+  },
+  "resize05": {
+   "abl-s2": 0.77
+  },
+  "plat_instagram": {
+   "abl-s2": 0.984
+  },
+  "plat_twitter": {
+   "abl-s2": 0.99
+  },
+  "plat_whatsapp": {
+   "abl-s2": 0.989
+  },
+  "plat_facebook": {
+   "abl-s2": 0.986
+  },
+  "plat_telegram": {
+   "abl-s2": 0.986
+  },
+  "vae_seen": {
+   "abl-s2": 0.318
+  },
+  "vae_sdxl": {
+   "abl-s2": 0.315
+  },
+  "vae_ema": {
+   "abl-s2": 0.354
+  },
+  "taesd": {
+   "abl-s2": 0.158
+  },
+  "bmshj_q3": {
+   "abl-s2": 0.0
+  },
+  "bmshj_q1": {
+   "abl-s2": 0.0
+  },
+  "cheng_q3": {
+   "abl-s2": 0.0
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s2": 0.192
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s2": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s2": 0.295
+  }
+ },
+ "div2k/no_vae-s2": {
+  "clean": {
+   "abl-s2": 0.999
+  },
+  "jpeg90": {
+   "abl-s2": 0.996
+  },
+  "jpeg70": {
+   "abl-s2": 0.985
+  },
+  "jpeg50": {
+   "abl-s2": 0.964
+  },
+  "jpeg30": {
+   "abl-s2": 0.466
+  },
+  "webp50": {
+   "abl-s2": 0.964
+  },
+  "blur1": {
+   "abl-s2": 0.867
+  },
+  "noise02": {
+   "abl-s2": 0.999
+  },
+  "resize05": {
+   "abl-s2": 0.289
+  },
+  "plat_instagram": {
+   "abl-s2": 0.985
+  },
+  "plat_twitter": {
+   "abl-s2": 0.993
+  },
+  "plat_whatsapp": {
+   "abl-s2": 0.989
+  },
+  "plat_facebook": {
+   "abl-s2": 0.984
+  },
+  "plat_telegram": {
+   "abl-s2": 0.992
+  },
+  "vae_seen": {
+   "abl-s2": 0.0
+  },
+  "vae_sdxl": {
+   "abl-s2": 0.0
+  },
+  "vae_ema": {
+   "abl-s2": 0.0
+  },
+  "taesd": {
+   "abl-s2": 0.0
+  },
+  "bmshj_q3": {
+   "abl-s2": 0.0
+  },
+  "bmshj_q1": {
+   "abl-s2": 0.0
+  },
+  "cheng_q3": {
+   "abl-s2": 0.003
+  },
+  "comp_sdxl_whatsapp": {
+   "abl-s2": 0.0
+  },
+  "comp_instagram_bmshj3": {
+   "abl-s2": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "abl-s2": 0.0
+  }
+ },
+ "coco/advprov-s0": {
+  "clean": {
+   "main-s0": 0.993
+  },
+  "jpeg90": {
+   "main-s0": 0.964
+  },
+  "jpeg70": {
+   "main-s0": 0.944
+  },
+  "jpeg50": {
+   "main-s0": 0.934
+  },
+  "jpeg30": {
+   "main-s0": 0.925
+  },
+  "webp50": {
+   "main-s0": 0.946
+  },
+  "blur1": {
+   "main-s0": 0.973
+  },
+  "noise02": {
+   "main-s0": 0.991
+  },
+  "resize05": {
+   "main-s0": 0.804
+  },
+  "plat_instagram": {
+   "main-s0": 0.933
+  },
+  "plat_twitter": {
+   "main-s0": 0.96
+  },
+  "plat_whatsapp": {
+   "main-s0": 0.952
+  },
+  "plat_facebook": {
+   "main-s0": 0.948
+  },
+  "plat_telegram": {
+   "main-s0": 0.945
+  },
+  "vae_seen": {
+   "main-s0": 0.28
+  },
+  "vae_sdxl": {
+   "main-s0": 0.327
+  },
+  "vae_ema": {
+   "main-s0": 0.244
+  },
+  "taesd": {
+   "main-s0": 0.089
+  },
+  "bmshj_q3": {
+   "main-s0": 0.07
+  },
+  "bmshj_q1": {
+   "main-s0": 0.0
+  },
+  "cheng_q3": {
+   "main-s0": 0.25
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s0": 0.293
+  },
+  "comp_instagram_bmshj3": {
+   "main-s0": 0.553
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s0": 0.309
+  },
+  "diff_025": {
+   "main-s0": 0.117
+  },
+  "diff_050": {
+   "main-s0": 0.0
+  },
+  "tm_remover": {
+   "main-s0": 0.992
+  },
+  "adapt_32": {
+   "main-s0": 0.0
+  },
+  "adapt_38": {
+   "main-s0": 0.0
+  }
+ },
+ "coco/control-s0": {
+  "clean": {
+   "main-s0": 1.0
+  },
+  "jpeg90": {
+   "main-s0": 1.0
+  },
+  "jpeg70": {
+   "main-s0": 1.0
+  },
+  "jpeg50": {
+   "main-s0": 0.998
+  },
+  "jpeg30": {
+   "main-s0": 0.997
+  },
+  "webp50": {
+   "main-s0": 0.999
+  },
+  "blur1": {
+   "main-s0": 1.0
+  },
+  "noise02": {
+   "main-s0": 1.0
+  },
+  "resize05": {
+   "main-s0": 0.997
+  },
+  "plat_instagram": {
+   "main-s0": 1.0
+  },
+  "plat_twitter": {
+   "main-s0": 1.0
+  },
+  "plat_whatsapp": {
+   "main-s0": 1.0
+  },
+  "plat_facebook": {
+   "main-s0": 1.0
+  },
+  "plat_telegram": {
+   "main-s0": 1.0
+  },
+  "vae_seen": {
+   "main-s0": 0.014
+  },
+  "vae_sdxl": {
+   "main-s0": 0.048
+  },
+  "vae_ema": {
+   "main-s0": 0.012
+  },
+  "taesd": {
+   "main-s0": 0.0
+  },
+  "bmshj_q3": {
+   "main-s0": 0.0
+  },
+  "bmshj_q1": {
+   "main-s0": 0.0
+  },
+  "cheng_q3": {
+   "main-s0": 0.005
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s0": 0.048
+  },
+  "comp_instagram_bmshj3": {
+   "main-s0": 0.3
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s0": 0.068
+  },
+  "diff_025": {
+   "main-s0": 0.168
+  },
+  "diff_050": {
+   "main-s0": 0.0
+  },
+  "tm_remover": {
+   "main-s0": 1.0
+  },
+  "adapt_32": {
+   "main-s0": 0.172
+  },
+  "adapt_38": {
+   "main-s0": 0.356
+  }
+ },
+ "coco/p1v2-s0": {
+  "clean": {
+   "main-s0": 1.0
+  },
+  "jpeg90": {
+   "main-s0": 1.0
+  },
+  "jpeg70": {
+   "main-s0": 0.999
+  },
+  "jpeg50": {
+   "main-s0": 0.997
+  },
+  "jpeg30": {
+   "main-s0": 0.996
+  },
+  "webp50": {
+   "main-s0": 0.999
+  },
+  "blur1": {
+   "main-s0": 1.0
+  },
+  "noise02": {
+   "main-s0": 1.0
+  },
+  "resize05": {
+   "main-s0": 0.997
+  },
+  "plat_instagram": {
+   "main-s0": 1.0
+  },
+  "plat_twitter": {
+   "main-s0": 1.0
+  },
+  "plat_whatsapp": {
+   "main-s0": 0.999
+  },
+  "plat_facebook": {
+   "main-s0": 0.999
+  },
+  "plat_telegram": {
+   "main-s0": 1.0
+  },
+  "vae_seen": {
+   "main-s0": 0.012
+  },
+  "vae_sdxl": {
+   "main-s0": 0.045
+  },
+  "vae_ema": {
+   "main-s0": 0.011
+  },
+  "taesd": {
+   "main-s0": 0.0
+  },
+  "bmshj_q3": {
+   "main-s0": 0.0
+  },
+  "bmshj_q1": {
+   "main-s0": 0.0
+  },
+  "cheng_q3": {
+   "main-s0": 0.001
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s0": 0.043
+  },
+  "comp_instagram_bmshj3": {
+   "main-s0": 0.255
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s0": 0.057
+  },
+  "diff_025": {
+   "main-s0": 0.128
+  },
+  "diff_050": {
+   "main-s0": 0.0
+  },
+  "tm_remover": {
+   "main-s0": 1.0
+  },
+  "adapt_32": {
+   "main-s0": 0.013
+  },
+  "adapt_38": {
+   "main-s0": 0.242
+  }
+ },
+ "coco/trustmark_q": {
+  "clean": {
+   "main-s0": 1.0
+  },
+  "jpeg90": {
+   "main-s0": 0.924
+  },
+  "jpeg70": {
+   "main-s0": 0.796
+  },
+  "jpeg50": {
+   "main-s0": 0.649
+  },
+  "jpeg30": {
+   "main-s0": 0.256
+  },
+  "webp50": {
+   "main-s0": 0.381
+  },
+  "blur1": {
+   "main-s0": 1.0
+  },
+  "noise02": {
+   "main-s0": 0.999
+  },
+  "resize05": {
+   "main-s0": 0.996
+  },
+  "plat_instagram": {
+   "main-s0": 0.821
+  },
+  "plat_twitter": {
+   "main-s0": 0.882
+  },
+  "plat_whatsapp": {
+   "main-s0": 0.866
+  },
+  "plat_facebook": {
+   "main-s0": 0.81
+  },
+  "plat_telegram": {
+   "main-s0": 0.848
+  },
+  "vae_seen": {
+   "main-s0": 0.001
+  },
+  "vae_sdxl": {
+   "main-s0": 0.003
+  },
+  "vae_ema": {
+   "main-s0": 0.001
+  },
+  "taesd": {
+   "main-s0": 0.0
+  },
+  "bmshj_q3": {
+   "main-s0": 0.001
+  },
+  "bmshj_q1": {
+   "main-s0": 0.0
+  },
+  "cheng_q3": {
+   "main-s0": 0.023
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s0": 0.002
+  },
+  "comp_instagram_bmshj3": {
+   "main-s0": 0.001
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s0": 0.0
+  },
+  "diff_025": {
+   "main-s0": 0.001
+  },
+  "diff_050": {
+   "main-s0": 0.0
+  },
+  "tm_remover": {
+   "main-s0": 0.998
+  }
+ },
+ "div2k/advprov-s0": {
+  "clean": {
+   "main-s0": 0.989
+  },
+  "jpeg90": {
+   "main-s0": 0.961
+  },
+  "jpeg70": {
+   "main-s0": 0.947
+  },
+  "jpeg50": {
+   "main-s0": 0.94
+  },
+  "jpeg30": {
+   "main-s0": 0.931
+  },
+  "webp50": {
+   "main-s0": 0.95
+  },
+  "blur1": {
+   "main-s0": 0.975
+  },
+  "noise02": {
+   "main-s0": 0.987
+  },
+  "resize05": {
+   "main-s0": 0.877
+  },
+  "plat_instagram": {
+   "main-s0": 0.941
+  },
+  "plat_twitter": {
+   "main-s0": 0.956
+  },
+  "plat_whatsapp": {
+   "main-s0": 0.947
+  },
+  "plat_facebook": {
+   "main-s0": 0.943
+  },
+  "plat_telegram": {
+   "main-s0": 0.946
+  },
+  "vae_seen": {
+   "main-s0": 0.64
+  },
+  "vae_sdxl": {
+   "main-s0": 0.669
+  },
+  "vae_ema": {
+   "main-s0": 0.618
+  },
+  "taesd": {
+   "main-s0": 0.455
+  },
+  "bmshj_q3": {
+   "main-s0": 0.252
+  },
+  "bmshj_q1": {
+   "main-s0": 0.0
+  },
+  "cheng_q3": {
+   "main-s0": 0.377
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s0": 0.653
+  },
+  "comp_instagram_bmshj3": {
+   "main-s0": 0.726
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s0": 0.664
+  }
+ },
+ "div2k/control-s0": {
+  "clean": {
+   "main-s0": 1.0
+  },
+  "jpeg90": {
+   "main-s0": 1.0
+  },
+  "jpeg70": {
+   "main-s0": 0.998
+  },
+  "jpeg50": {
+   "main-s0": 0.997
+  },
+  "jpeg30": {
+   "main-s0": 0.995
+  },
+  "webp50": {
+   "main-s0": 0.995
+  },
+  "blur1": {
+   "main-s0": 1.0
+  },
+  "noise02": {
+   "main-s0": 1.0
+  },
+  "resize05": {
+   "main-s0": 0.996
+  },
+  "plat_instagram": {
+   "main-s0": 1.0
+  },
+  "plat_twitter": {
+   "main-s0": 1.0
+  },
+  "plat_whatsapp": {
+   "main-s0": 1.0
+  },
+  "plat_facebook": {
+   "main-s0": 1.0
+  },
+  "plat_telegram": {
+   "main-s0": 1.0
+  },
+  "vae_seen": {
+   "main-s0": 0.24
+  },
+  "vae_sdxl": {
+   "main-s0": 0.368
+  },
+  "vae_ema": {
+   "main-s0": 0.23
+  },
+  "taesd": {
+   "main-s0": 0.016
+  },
+  "bmshj_q3": {
+   "main-s0": 0.004
+  },
+  "bmshj_q1": {
+   "main-s0": 0.0
+  },
+  "cheng_q3": {
+   "main-s0": 0.013
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s0": 0.365
+  },
+  "comp_instagram_bmshj3": {
+   "main-s0": 0.501
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s0": 0.403
+  }
+ },
+ "div2k/p1v2-s0": {
+  "clean": {
+   "main-s0": 1.0
+  },
+  "jpeg90": {
+   "main-s0": 1.0
+  },
+  "jpeg70": {
+   "main-s0": 0.998
+  },
+  "jpeg50": {
+   "main-s0": 0.998
+  },
+  "jpeg30": {
+   "main-s0": 0.994
+  },
+  "webp50": {
+   "main-s0": 0.995
+  },
+  "blur1": {
+   "main-s0": 1.0
+  },
+  "noise02": {
+   "main-s0": 1.0
+  },
+  "resize05": {
+   "main-s0": 0.995
+  },
+  "plat_instagram": {
+   "main-s0": 0.999
+  },
+  "plat_twitter": {
+   "main-s0": 0.999
+  },
+  "plat_whatsapp": {
+   "main-s0": 0.999
+  },
+  "plat_facebook": {
+   "main-s0": 0.999
+  },
+  "plat_telegram": {
+   "main-s0": 0.999
+  },
+  "vae_seen": {
+   "main-s0": 0.215
+  },
+  "vae_sdxl": {
+   "main-s0": 0.332
+  },
+  "vae_ema": {
+   "main-s0": 0.204
+  },
+  "taesd": {
+   "main-s0": 0.008
+  },
+  "bmshj_q3": {
+   "main-s0": 0.0
+  },
+  "bmshj_q1": {
+   "main-s0": 0.0
+  },
+  "cheng_q3": {
+   "main-s0": 0.002
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s0": 0.333
+  },
+  "comp_instagram_bmshj3": {
+   "main-s0": 0.444
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s0": 0.367
+  }
+ },
+ "div2k/trustmark_q": {
+  "clean": {
+   "main-s0": 1.0
+  },
+  "jpeg90": {
+   "main-s0": 0.868
+  },
+  "jpeg70": {
+   "main-s0": 0.81
+  },
+  "jpeg50": {
+   "main-s0": 0.647
+  },
+  "jpeg30": {
+   "main-s0": 0.24
+  },
+  "webp50": {
+   "main-s0": 0.197
+  },
+  "blur1": {
+   "main-s0": 0.999
+  },
+  "noise02": {
+   "main-s0": 0.991
+  },
+  "resize05": {
+   "main-s0": 0.991
+  },
+  "plat_instagram": {
+   "main-s0": 0.805
+  },
+  "plat_twitter": {
+   "main-s0": 0.849
+  },
+  "plat_whatsapp": {
+   "main-s0": 0.841
+  },
+  "plat_facebook": {
+   "main-s0": 0.774
+  },
+  "plat_telegram": {
+   "main-s0": 0.84
+  },
+  "vae_seen": {
+   "main-s0": 0.109
+  },
+  "vae_sdxl": {
+   "main-s0": 0.156
+  },
+  "vae_ema": {
+   "main-s0": 0.106
+  },
+  "taesd": {
+   "main-s0": 0.047
+  },
+  "bmshj_q3": {
+   "main-s0": 0.001
+  },
+  "bmshj_q1": {
+   "main-s0": 0.0
+  },
+  "cheng_q3": {
+   "main-s0": 0.019
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s0": 0.102
+  },
+  "comp_instagram_bmshj3": {
+   "main-s0": 0.001
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s0": 0.104
+  }
+ },
+ "coco/advprov-s1": {
+  "clean": {
+   "main-s1": 0.987
+  },
+  "jpeg90": {
+   "main-s1": 0.99
+  },
+  "jpeg70": {
+   "main-s1": 0.986
+  },
+  "jpeg50": {
+   "main-s1": 0.985
+  },
+  "jpeg30": {
+   "main-s1": 0.975
+  },
+  "webp50": {
+   "main-s1": 0.99
+  },
+  "blur1": {
+   "main-s1": 0.988
+  },
+  "noise02": {
+   "main-s1": 0.985
+  },
+  "resize05": {
+   "main-s1": 0.551
+  },
+  "plat_instagram": {
+   "main-s1": 0.981
+  },
+  "plat_twitter": {
+   "main-s1": 0.99
+  },
+  "plat_whatsapp": {
+   "main-s1": 0.991
+  },
+  "plat_facebook": {
+   "main-s1": 0.986
+  },
+  "plat_telegram": {
+   "main-s1": 0.985
+  },
+  "vae_seen": {
+   "main-s1": 0.275
+  },
+  "vae_sdxl": {
+   "main-s1": 0.297
+  },
+  "vae_ema": {
+   "main-s1": 0.283
+  },
+  "taesd": {
+   "main-s1": 0.072
+  },
+  "bmshj_q3": {
+   "main-s1": 0.045
+  },
+  "bmshj_q1": {
+   "main-s1": 0.0
+  },
+  "cheng_q3": {
+   "main-s1": 0.235
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s1": 0.275
+  },
+  "comp_instagram_bmshj3": {
+   "main-s1": 0.556
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s1": 0.33
+  },
+  "diff_025": {
+   "main-s1": 0.143
+  },
+  "diff_050": {
+   "main-s1": 0.0
+  },
+  "tm_remover": {
+   "main-s1": 0.987
+  },
+  "adapt_32": {
+   "main-s1": 0.0
+  },
+  "adapt_38": {
+   "main-s1": 0.0
+  }
+ },
+ "coco/control-s1": {
+  "clean": {
+   "main-s1": 1.0
+  },
+  "jpeg90": {
+   "main-s1": 1.0
+  },
+  "jpeg70": {
+   "main-s1": 1.0
+  },
+  "jpeg50": {
+   "main-s1": 0.999
+  },
+  "jpeg30": {
+   "main-s1": 0.998
+  },
+  "webp50": {
+   "main-s1": 1.0
+  },
+  "blur1": {
+   "main-s1": 1.0
+  },
+  "noise02": {
+   "main-s1": 1.0
+  },
+  "resize05": {
+   "main-s1": 0.989
+  },
+  "plat_instagram": {
+   "main-s1": 1.0
+  },
+  "plat_twitter": {
+   "main-s1": 1.0
+  },
+  "plat_whatsapp": {
+   "main-s1": 1.0
+  },
+  "plat_facebook": {
+   "main-s1": 1.0
+  },
+  "plat_telegram": {
+   "main-s1": 1.0
+  },
+  "vae_seen": {
+   "main-s1": 0.018
+  },
+  "vae_sdxl": {
+   "main-s1": 0.054
+  },
+  "vae_ema": {
+   "main-s1": 0.022
+  },
+  "taesd": {
+   "main-s1": 0.0
+  },
+  "bmshj_q3": {
+   "main-s1": 0.0
+  },
+  "bmshj_q1": {
+   "main-s1": 0.0
+  },
+  "cheng_q3": {
+   "main-s1": 0.002
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s1": 0.052
+  },
+  "comp_instagram_bmshj3": {
+   "main-s1": 0.303
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s1": 0.076
+  },
+  "diff_025": {
+   "main-s1": 0.255
+  },
+  "diff_050": {
+   "main-s1": 0.0
+  },
+  "tm_remover": {
+   "main-s1": 1.0
+  },
+  "adapt_32": {
+   "main-s1": 0.05
+  },
+  "adapt_38": {
+   "main-s1": 0.326
+  }
+ },
+ "coco/p1v2-s1": {
+  "clean": {
+   "main-s1": 1.0
+  },
+  "jpeg90": {
+   "main-s1": 1.0
+  },
+  "jpeg70": {
+   "main-s1": 1.0
+  },
+  "jpeg50": {
+   "main-s1": 0.999
+  },
+  "jpeg30": {
+   "main-s1": 0.999
+  },
+  "webp50": {
+   "main-s1": 0.999
+  },
+  "blur1": {
+   "main-s1": 1.0
+  },
+  "noise02": {
+   "main-s1": 1.0
+  },
+  "resize05": {
+   "main-s1": 0.995
+  },
+  "plat_instagram": {
+   "main-s1": 1.0
+  },
+  "plat_twitter": {
+   "main-s1": 1.0
+  },
+  "plat_whatsapp": {
+   "main-s1": 1.0
+  },
+  "plat_facebook": {
+   "main-s1": 1.0
+  },
+  "plat_telegram": {
+   "main-s1": 0.999
+  },
+  "vae_seen": {
+   "main-s1": 0.024
+  },
+  "vae_sdxl": {
+   "main-s1": 0.069
+  },
+  "vae_ema": {
+   "main-s1": 0.022
+  },
+  "taesd": {
+   "main-s1": 0.0
+  },
+  "bmshj_q3": {
+   "main-s1": 0.0
+  },
+  "bmshj_q1": {
+   "main-s1": 0.0
+  },
+  "cheng_q3": {
+   "main-s1": 0.005
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s1": 0.071
+  },
+  "comp_instagram_bmshj3": {
+   "main-s1": 0.481
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s1": 0.075
+  },
+  "diff_025": {
+   "main-s1": 0.283
+  },
+  "diff_050": {
+   "main-s1": 0.0
+  },
+  "tm_remover": {
+   "main-s1": 1.0
+  },
+  "adapt_32": {
+   "main-s1": 0.081
+  },
+  "adapt_38": {
+   "main-s1": 0.383
+  }
+ },
+ "div2k/advprov-s1": {
+  "clean": {
+   "main-s1": 0.982
+  },
+  "jpeg90": {
+   "main-s1": 0.983
+  },
+  "jpeg70": {
+   "main-s1": 0.977
+  },
+  "jpeg50": {
+   "main-s1": 0.974
+  },
+  "jpeg30": {
+   "main-s1": 0.964
+  },
+  "webp50": {
+   "main-s1": 0.975
+  },
+  "blur1": {
+   "main-s1": 0.988
+  },
+  "noise02": {
+   "main-s1": 0.983
+  },
+  "resize05": {
+   "main-s1": 0.712
+  },
+  "plat_instagram": {
+   "main-s1": 0.973
+  },
+  "plat_twitter": {
+   "main-s1": 0.979
+  },
+  "plat_whatsapp": {
+   "main-s1": 0.978
+  },
+  "plat_facebook": {
+   "main-s1": 0.979
+  },
+  "plat_telegram": {
+   "main-s1": 0.969
+  },
+  "vae_seen": {
+   "main-s1": 0.672
+  },
+  "vae_sdxl": {
+   "main-s1": 0.657
+  },
+  "vae_ema": {
+   "main-s1": 0.655
+  },
+  "taesd": {
+   "main-s1": 0.414
+  },
+  "bmshj_q3": {
+   "main-s1": 0.092
+  },
+  "bmshj_q1": {
+   "main-s1": 0.0
+  },
+  "cheng_q3": {
+   "main-s1": 0.288
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s1": 0.65
+  },
+  "comp_instagram_bmshj3": {
+   "main-s1": 0.716
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s1": 0.669
+  }
+ },
+ "div2k/control-s1": {
+  "clean": {
+   "main-s1": 1.0
+  },
+  "jpeg90": {
+   "main-s1": 1.0
+  },
+  "jpeg70": {
+   "main-s1": 0.999
+  },
+  "jpeg50": {
+   "main-s1": 0.996
+  },
+  "jpeg30": {
+   "main-s1": 0.994
+  },
+  "webp50": {
+   "main-s1": 0.991
+  },
+  "blur1": {
+   "main-s1": 0.999
+  },
+  "noise02": {
+   "main-s1": 1.0
+  },
+  "resize05": {
+   "main-s1": 0.989
+  },
+  "plat_instagram": {
+   "main-s1": 0.999
+  },
+  "plat_twitter": {
+   "main-s1": 1.0
+  },
+  "plat_whatsapp": {
+   "main-s1": 1.0
+  },
+  "plat_facebook": {
+   "main-s1": 0.999
+  },
+  "plat_telegram": {
+   "main-s1": 0.998
+  },
+  "vae_seen": {
+   "main-s1": 0.298
+  },
+  "vae_sdxl": {
+   "main-s1": 0.364
+  },
+  "vae_ema": {
+   "main-s1": 0.278
+  },
+  "taesd": {
+   "main-s1": 0.015
+  },
+  "bmshj_q3": {
+   "main-s1": 0.0
+  },
+  "bmshj_q1": {
+   "main-s1": 0.0
+  },
+  "cheng_q3": {
+   "main-s1": 0.009
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s1": 0.37
+  },
+  "comp_instagram_bmshj3": {
+   "main-s1": 0.531
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s1": 0.424
+  }
+ },
+ "div2k/p1v2-s1": {
+  "clean": {
+   "main-s1": 0.999
+  },
+  "jpeg90": {
+   "main-s1": 0.999
+  },
+  "jpeg70": {
+   "main-s1": 0.998
+  },
+  "jpeg50": {
+   "main-s1": 0.997
+  },
+  "jpeg30": {
+   "main-s1": 0.996
+  },
+  "webp50": {
+   "main-s1": 0.991
+  },
+  "blur1": {
+   "main-s1": 0.999
+  },
+  "noise02": {
+   "main-s1": 1.0
+  },
+  "resize05": {
+   "main-s1": 0.995
+  },
+  "plat_instagram": {
+   "main-s1": 0.999
+  },
+  "plat_twitter": {
+   "main-s1": 0.999
+  },
+  "plat_whatsapp": {
+   "main-s1": 0.998
+  },
+  "plat_facebook": {
+   "main-s1": 0.997
+  },
+  "plat_telegram": {
+   "main-s1": 0.999
+  },
+  "vae_seen": {
+   "main-s1": 0.285
+  },
+  "vae_sdxl": {
+   "main-s1": 0.393
+  },
+  "vae_ema": {
+   "main-s1": 0.255
+  },
+  "taesd": {
+   "main-s1": 0.011
+  },
+  "bmshj_q3": {
+   "main-s1": 0.001
+  },
+  "bmshj_q1": {
+   "main-s1": 0.0
+  },
+  "cheng_q3": {
+   "main-s1": 0.014
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s1": 0.391
+  },
+  "comp_instagram_bmshj3": {
+   "main-s1": 0.665
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s1": 0.423
+  }
+ },
+ "coco/advprov-s2": {
+  "clean": {
+   "main-s2": 0.975
+  },
+  "jpeg90": {
+   "main-s2": 0.942
+  },
+  "jpeg70": {
+   "main-s2": 0.942
+  },
+  "jpeg50": {
+   "main-s2": 0.858
+  },
+  "jpeg30": {
+   "main-s2": 0.231
+  },
+  "webp50": {
+   "main-s2": 0.913
+  },
+  "blur1": {
+   "main-s2": 0.864
+  },
+  "noise02": {
+   "main-s2": 0.956
+  },
+  "resize05": {
+   "main-s2": 0.027
+  },
+  "plat_instagram": {
+   "main-s2": 0.92
+  },
+  "plat_twitter": {
+   "main-s2": 0.945
+  },
+  "plat_whatsapp": {
+   "main-s2": 0.945
+  },
+  "plat_facebook": {
+   "main-s2": 0.936
+  },
+  "plat_telegram": {
+   "main-s2": 0.927
+  },
+  "vae_seen": {
+   "main-s2": 0.114
+  },
+  "vae_sdxl": {
+   "main-s2": 0.082
+  },
+  "vae_ema": {
+   "main-s2": 0.107
+  },
+  "taesd": {
+   "main-s2": 0.01
+  },
+  "bmshj_q3": {
+   "main-s2": 0.0
+  },
+  "bmshj_q1": {
+   "main-s2": 0.0
+  },
+  "cheng_q3": {
+   "main-s2": 0.0
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s2": 0.035
+  },
+  "comp_instagram_bmshj3": {
+   "main-s2": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s2": 0.083
+  },
+  "diff_025": {
+   "main-s2": 0.444
+  },
+  "diff_050": {
+   "main-s2": 0.0
+  },
+  "tm_remover": {
+   "main-s2": 0.973
+  },
+  "adapt_32": {
+   "main-s2": 0.0
+  },
+  "adapt_38": {
+   "main-s2": 0.0
+  }
+ },
+ "coco/control-s2": {
+  "clean": {
+   "main-s2": 1.0
+  },
+  "jpeg90": {
+   "main-s2": 1.0
+  },
+  "jpeg70": {
+   "main-s2": 1.0
+  },
+  "jpeg50": {
+   "main-s2": 1.0
+  },
+  "jpeg30": {
+   "main-s2": 0.873
+  },
+  "webp50": {
+   "main-s2": 0.999
+  },
+  "blur1": {
+   "main-s2": 1.0
+  },
+  "noise02": {
+   "main-s2": 1.0
+  },
+  "resize05": {
+   "main-s2": 1.0
+  },
+  "plat_instagram": {
+   "main-s2": 1.0
+  },
+  "plat_twitter": {
+   "main-s2": 1.0
+  },
+  "plat_whatsapp": {
+   "main-s2": 1.0
+  },
+  "plat_facebook": {
+   "main-s2": 1.0
+  },
+  "plat_telegram": {
+   "main-s2": 1.0
+  },
+  "vae_seen": {
+   "main-s2": 0.0
+  },
+  "vae_sdxl": {
+   "main-s2": 0.0
+  },
+  "vae_ema": {
+   "main-s2": 0.0
+  },
+  "taesd": {
+   "main-s2": 0.0
+  },
+  "bmshj_q3": {
+   "main-s2": 0.0
+  },
+  "bmshj_q1": {
+   "main-s2": 0.0
+  },
+  "cheng_q3": {
+   "main-s2": 0.0
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s2": 0.0
+  },
+  "comp_instagram_bmshj3": {
+   "main-s2": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s2": 0.0
+  },
+  "diff_025": {
+   "main-s2": 0.25
+  },
+  "diff_050": {
+   "main-s2": 0.001
+  },
+  "tm_remover": {
+   "main-s2": 1.0
+  },
+  "adapt_32": {
+   "main-s2": 0.0
+  },
+  "adapt_38": {
+   "main-s2": 0.428
+  }
+ },
+ "coco/p1v2-s2": {
+  "clean": {
+   "main-s2": 1.0
+  },
+  "jpeg90": {
+   "main-s2": 1.0
+  },
+  "jpeg70": {
+   "main-s2": 0.999
+  },
+  "jpeg50": {
+   "main-s2": 0.993
+  },
+  "jpeg30": {
+   "main-s2": 0.872
+  },
+  "webp50": {
+   "main-s2": 0.993
+  },
+  "blur1": {
+   "main-s2": 1.0
+  },
+  "noise02": {
+   "main-s2": 1.0
+  },
+  "resize05": {
+   "main-s2": 0.998
+  },
+  "plat_instagram": {
+   "main-s2": 0.999
+  },
+  "plat_twitter": {
+   "main-s2": 1.0
+  },
+  "plat_whatsapp": {
+   "main-s2": 0.999
+  },
+  "plat_facebook": {
+   "main-s2": 0.999
+  },
+  "plat_telegram": {
+   "main-s2": 0.999
+  },
+  "vae_seen": {
+   "main-s2": 0.0
+  },
+  "vae_sdxl": {
+   "main-s2": 0.0
+  },
+  "vae_ema": {
+   "main-s2": 0.0
+  },
+  "taesd": {
+   "main-s2": 0.0
+  },
+  "bmshj_q3": {
+   "main-s2": 0.0
+  },
+  "bmshj_q1": {
+   "main-s2": 0.0
+  },
+  "cheng_q3": {
+   "main-s2": 0.0
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s2": 0.0
+  },
+  "comp_instagram_bmshj3": {
+   "main-s2": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s2": 0.0
+  },
+  "diff_025": {
+   "main-s2": 0.187
+  },
+  "diff_050": {
+   "main-s2": 0.002
+  },
+  "tm_remover": {
+   "main-s2": 1.0
+  },
+  "adapt_32": {
+   "main-s2": 0.005
+  },
+  "adapt_38": {
+   "main-s2": 0.398
+  }
+ },
+ "div2k/advprov-s2": {
+  "clean": {
+   "main-s2": 0.964
+  },
+  "jpeg90": {
+   "main-s2": 0.933
+  },
+  "jpeg70": {
+   "main-s2": 0.929
+  },
+  "jpeg50": {
+   "main-s2": 0.859
+  },
+  "jpeg30": {
+   "main-s2": 0.224
+  },
+  "webp50": {
+   "main-s2": 0.895
+  },
+  "blur1": {
+   "main-s2": 0.887
+  },
+  "noise02": {
+   "main-s2": 0.956
+  },
+  "resize05": {
+   "main-s2": 0.08
+  },
+  "plat_instagram": {
+   "main-s2": 0.929
+  },
+  "plat_twitter": {
+   "main-s2": 0.939
+  },
+  "plat_whatsapp": {
+   "main-s2": 0.94
+  },
+  "plat_facebook": {
+   "main-s2": 0.934
+  },
+  "plat_telegram": {
+   "main-s2": 0.923
+  },
+  "vae_seen": {
+   "main-s2": 0.485
+  },
+  "vae_sdxl": {
+   "main-s2": 0.422
+  },
+  "vae_ema": {
+   "main-s2": 0.471
+  },
+  "taesd": {
+   "main-s2": 0.206
+  },
+  "bmshj_q3": {
+   "main-s2": 0.0
+  },
+  "bmshj_q1": {
+   "main-s2": 0.0
+  },
+  "cheng_q3": {
+   "main-s2": 0.0
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s2": 0.28
+  },
+  "comp_instagram_bmshj3": {
+   "main-s2": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s2": 0.406
+  }
+ },
+ "div2k/control-s2": {
+  "clean": {
+   "main-s2": 1.0
+  },
+  "jpeg90": {
+   "main-s2": 1.0
+  },
+  "jpeg70": {
+   "main-s2": 1.0
+  },
+  "jpeg50": {
+   "main-s2": 0.988
+  },
+  "jpeg30": {
+   "main-s2": 0.671
+  },
+  "webp50": {
+   "main-s2": 0.975
+  },
+  "blur1": {
+   "main-s2": 1.0
+  },
+  "noise02": {
+   "main-s2": 1.0
+  },
+  "resize05": {
+   "main-s2": 0.996
+  },
+  "plat_instagram": {
+   "main-s2": 0.999
+  },
+  "plat_twitter": {
+   "main-s2": 1.0
+  },
+  "plat_whatsapp": {
+   "main-s2": 1.0
+  },
+  "plat_facebook": {
+   "main-s2": 1.0
+  },
+  "plat_telegram": {
+   "main-s2": 1.0
+  },
+  "vae_seen": {
+   "main-s2": 0.0
+  },
+  "vae_sdxl": {
+   "main-s2": 0.0
+  },
+  "vae_ema": {
+   "main-s2": 0.0
+  },
+  "taesd": {
+   "main-s2": 0.0
+  },
+  "bmshj_q3": {
+   "main-s2": 0.0
+  },
+  "bmshj_q1": {
+   "main-s2": 0.0
+  },
+  "cheng_q3": {
+   "main-s2": 0.0
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s2": 0.0
+  },
+  "comp_instagram_bmshj3": {
+   "main-s2": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s2": 0.0
+  }
+ },
+ "div2k/p1v2-s2": {
+  "clean": {
+   "main-s2": 1.0
+  },
+  "jpeg90": {
+   "main-s2": 0.999
+  },
+  "jpeg70": {
+   "main-s2": 0.995
+  },
+  "jpeg50": {
+   "main-s2": 0.987
+  },
+  "jpeg30": {
+   "main-s2": 0.712
+  },
+  "webp50": {
+   "main-s2": 0.976
+  },
+  "blur1": {
+   "main-s2": 1.0
+  },
+  "noise02": {
+   "main-s2": 1.0
+  },
+  "resize05": {
+   "main-s2": 0.994
+  },
+  "plat_instagram": {
+   "main-s2": 0.998
+  },
+  "plat_twitter": {
+   "main-s2": 0.999
+  },
+  "plat_whatsapp": {
+   "main-s2": 0.998
+  },
+  "plat_facebook": {
+   "main-s2": 0.996
+  },
+  "plat_telegram": {
+   "main-s2": 0.997
+  },
+  "vae_seen": {
+   "main-s2": 0.0
+  },
+  "vae_sdxl": {
+   "main-s2": 0.0
+  },
+  "vae_ema": {
+   "main-s2": 0.0
+  },
+  "taesd": {
+   "main-s2": 0.0
+  },
+  "bmshj_q3": {
+   "main-s2": 0.0
+  },
+  "bmshj_q1": {
+   "main-s2": 0.0
+  },
+  "cheng_q3": {
+   "main-s2": 0.0
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s2": 0.0
+  },
+  "comp_instagram_bmshj3": {
+   "main-s2": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s2": 0.0
+  }
+ },
+ "coco/advprov-s3": {
+  "clean": {
+   "main-s3": 0.806
+  },
+  "jpeg90": {
+   "main-s3": 0.798
+  },
+  "jpeg70": {
+   "main-s3": 0.856
+  },
+  "jpeg50": {
+   "main-s3": 0.777
+  },
+  "jpeg30": {
+   "main-s3": 0.199
+  },
+  "webp50": {
+   "main-s3": 0.806
+  },
+  "blur1": {
+   "main-s3": 0.831
+  },
+  "noise02": {
+   "main-s3": 0.708
+  },
+  "resize05": {
+   "main-s3": 0.075
+  },
+  "plat_instagram": {
+   "main-s3": 0.756
+  },
+  "plat_twitter": {
+   "main-s3": 0.831
+  },
+  "plat_whatsapp": {
+   "main-s3": 0.832
+  },
+  "plat_facebook": {
+   "main-s3": 0.839
+  },
+  "plat_telegram": {
+   "main-s3": 0.763
+  },
+  "vae_seen": {
+   "main-s3": 0.072
+  },
+  "vae_sdxl": {
+   "main-s3": 0.067
+  },
+  "vae_ema": {
+   "main-s3": 0.056
+  },
+  "taesd": {
+   "main-s3": 0.003
+  },
+  "bmshj_q3": {
+   "main-s3": 0.0
+  },
+  "bmshj_q1": {
+   "main-s3": 0.0
+  },
+  "cheng_q3": {
+   "main-s3": 0.0
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s3": 0.017
+  },
+  "comp_instagram_bmshj3": {
+   "main-s3": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s3": 0.057
+  },
+  "diff_025": {
+   "main-s3": 0.352
+  },
+  "diff_050": {
+   "main-s3": 0.003
+  },
+  "tm_remover": {
+   "main-s3": 0.812
+  },
+  "adapt_32": {
+   "main-s3": 0.0
+  },
+  "adapt_38": {
+   "main-s3": 0.0
+  }
+ },
+ "coco/control-s3": {
+  "clean": {
+   "main-s3": 1.0
+  },
+  "jpeg90": {
+   "main-s3": 1.0
+  },
+  "jpeg70": {
+   "main-s3": 1.0
+  },
+  "jpeg50": {
+   "main-s3": 1.0
+  },
+  "jpeg30": {
+   "main-s3": 0.943
+  },
+  "webp50": {
+   "main-s3": 1.0
+  },
+  "blur1": {
+   "main-s3": 1.0
+  },
+  "noise02": {
+   "main-s3": 1.0
+  },
+  "resize05": {
+   "main-s3": 1.0
+  },
+  "plat_instagram": {
+   "main-s3": 1.0
+  },
+  "plat_twitter": {
+   "main-s3": 1.0
+  },
+  "plat_whatsapp": {
+   "main-s3": 1.0
+  },
+  "plat_facebook": {
+   "main-s3": 1.0
+  },
+  "plat_telegram": {
+   "main-s3": 1.0
+  },
+  "vae_seen": {
+   "main-s3": 0.0
+  },
+  "vae_sdxl": {
+   "main-s3": 0.0
+  },
+  "vae_ema": {
+   "main-s3": 0.0
+  },
+  "taesd": {
+   "main-s3": 0.0
+  },
+  "bmshj_q3": {
+   "main-s3": 0.0
+  },
+  "bmshj_q1": {
+   "main-s3": 0.0
+  },
+  "cheng_q3": {
+   "main-s3": 0.0
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s3": 0.0
+  },
+  "comp_instagram_bmshj3": {
+   "main-s3": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s3": 0.0
+  },
+  "diff_025": {
+   "main-s3": 0.273
+  },
+  "diff_050": {
+   "main-s3": 0.003
+  },
+  "tm_remover": {
+   "main-s3": 1.0
+  },
+  "adapt_32": {
+   "main-s3": 0.005
+  },
+  "adapt_38": {
+   "main-s3": 0.429
+  }
+ },
+ "coco/p1v2-s3": {
+  "clean": {
+   "main-s3": 1.0
+  },
+  "jpeg90": {
+   "main-s3": 1.0
+  },
+  "jpeg70": {
+   "main-s3": 1.0
+  },
+  "jpeg50": {
+   "main-s3": 0.997
+  },
+  "jpeg30": {
+   "main-s3": 0.827
+  },
+  "webp50": {
+   "main-s3": 0.998
+  },
+  "blur1": {
+   "main-s3": 1.0
+  },
+  "noise02": {
+   "main-s3": 1.0
+  },
+  "resize05": {
+   "main-s3": 1.0
+  },
+  "plat_instagram": {
+   "main-s3": 1.0
+  },
+  "plat_twitter": {
+   "main-s3": 1.0
+  },
+  "plat_whatsapp": {
+   "main-s3": 1.0
+  },
+  "plat_facebook": {
+   "main-s3": 1.0
+  },
+  "plat_telegram": {
+   "main-s3": 1.0
+  },
+  "vae_seen": {
+   "main-s3": 0.0
+  },
+  "vae_sdxl": {
+   "main-s3": 0.0
+  },
+  "vae_ema": {
+   "main-s3": 0.0
+  },
+  "taesd": {
+   "main-s3": 0.0
+  },
+  "bmshj_q3": {
+   "main-s3": 0.0
+  },
+  "bmshj_q1": {
+   "main-s3": 0.0
+  },
+  "cheng_q3": {
+   "main-s3": 0.0
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s3": 0.0
+  },
+  "comp_instagram_bmshj3": {
+   "main-s3": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s3": 0.0
+  },
+  "diff_025": {
+   "main-s3": 0.148
+  },
+  "diff_050": {
+   "main-s3": 0.0
+  },
+  "tm_remover": {
+   "main-s3": 1.0
+  },
+  "adapt_32": {
+   "main-s3": 0.001
+  },
+  "adapt_38": {
+   "main-s3": 0.266
+  }
+ },
+ "div2k/advprov-s3": {
+  "clean": {
+   "main-s3": 0.861
+  },
+  "jpeg90": {
+   "main-s3": 0.863
+  },
+  "jpeg70": {
+   "main-s3": 0.887
+  },
+  "jpeg50": {
+   "main-s3": 0.83
+  },
+  "jpeg30": {
+   "main-s3": 0.183
+  },
+  "webp50": {
+   "main-s3": 0.834
+  },
+  "blur1": {
+   "main-s3": 0.869
+  },
+  "noise02": {
+   "main-s3": 0.798
+  },
+  "resize05": {
+   "main-s3": 0.145
+  },
+  "plat_instagram": {
+   "main-s3": 0.828
+  },
+  "plat_twitter": {
+   "main-s3": 0.861
+  },
+  "plat_whatsapp": {
+   "main-s3": 0.871
+  },
+  "plat_facebook": {
+   "main-s3": 0.876
+  },
+  "plat_telegram": {
+   "main-s3": 0.816
+  },
+  "vae_seen": {
+   "main-s3": 0.39
+  },
+  "vae_sdxl": {
+   "main-s3": 0.348
+  },
+  "vae_ema": {
+   "main-s3": 0.339
+  },
+  "taesd": {
+   "main-s3": 0.075
+  },
+  "bmshj_q3": {
+   "main-s3": 0.0
+  },
+  "bmshj_q1": {
+   "main-s3": 0.0
+  },
+  "cheng_q3": {
+   "main-s3": 0.0
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s3": 0.191
+  },
+  "comp_instagram_bmshj3": {
+   "main-s3": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s3": 0.359
+  }
+ },
+ "div2k/control-s3": {
+  "clean": {
+   "main-s3": 1.0
+  },
+  "jpeg90": {
+   "main-s3": 1.0
+  },
+  "jpeg70": {
+   "main-s3": 0.998
+  },
+  "jpeg50": {
+   "main-s3": 0.988
+  },
+  "jpeg30": {
+   "main-s3": 0.803
+  },
+  "webp50": {
+   "main-s3": 0.986
+  },
+  "blur1": {
+   "main-s3": 1.0
+  },
+  "noise02": {
+   "main-s3": 1.0
+  },
+  "resize05": {
+   "main-s3": 0.997
+  },
+  "plat_instagram": {
+   "main-s3": 0.999
+  },
+  "plat_twitter": {
+   "main-s3": 1.0
+  },
+  "plat_whatsapp": {
+   "main-s3": 1.0
+  },
+  "plat_facebook": {
+   "main-s3": 0.998
+  },
+  "plat_telegram": {
+   "main-s3": 1.0
+  },
+  "vae_seen": {
+   "main-s3": 0.0
+  },
+  "vae_sdxl": {
+   "main-s3": 0.0
+  },
+  "vae_ema": {
+   "main-s3": 0.0
+  },
+  "taesd": {
+   "main-s3": 0.0
+  },
+  "bmshj_q3": {
+   "main-s3": 0.0
+  },
+  "bmshj_q1": {
+   "main-s3": 0.0
+  },
+  "cheng_q3": {
+   "main-s3": 0.0
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s3": 0.0
+  },
+  "comp_instagram_bmshj3": {
+   "main-s3": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s3": 0.0
+  }
+ },
+ "div2k/p1v2-s3": {
+  "clean": {
+   "main-s3": 1.0
+  },
+  "jpeg90": {
+   "main-s3": 1.0
+  },
+  "jpeg70": {
+   "main-s3": 0.997
+  },
+  "jpeg50": {
+   "main-s3": 0.983
+  },
+  "jpeg30": {
+   "main-s3": 0.677
+  },
+  "webp50": {
+   "main-s3": 0.983
+  },
+  "blur1": {
+   "main-s3": 1.0
+  },
+  "noise02": {
+   "main-s3": 1.0
+  },
+  "resize05": {
+   "main-s3": 0.998
+  },
+  "plat_instagram": {
+   "main-s3": 1.0
+  },
+  "plat_twitter": {
+   "main-s3": 0.999
+  },
+  "plat_whatsapp": {
+   "main-s3": 0.997
+  },
+  "plat_facebook": {
+   "main-s3": 0.993
+  },
+  "plat_telegram": {
+   "main-s3": 0.997
+  },
+  "vae_seen": {
+   "main-s3": 0.0
+  },
+  "vae_sdxl": {
+   "main-s3": 0.0
+  },
+  "vae_ema": {
+   "main-s3": 0.0
+  },
+  "taesd": {
+   "main-s3": 0.0
+  },
+  "bmshj_q3": {
+   "main-s3": 0.0
+  },
+  "bmshj_q1": {
+   "main-s3": 0.0
+  },
+  "cheng_q3": {
+   "main-s3": 0.0
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s3": 0.0
+  },
+  "comp_instagram_bmshj3": {
+   "main-s3": 0.0
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s3": 0.0
+  }
+ },
+ "coco/advprov-s4": {
+  "clean": {
+   "main-s4": 0.982
+  },
+  "jpeg90": {
+   "main-s4": 0.956
+  },
+  "jpeg70": {
+   "main-s4": 0.92
+  },
+  "jpeg50": {
+   "main-s4": 0.918
+  },
+  "jpeg30": {
+   "main-s4": 0.898
+  },
+  "webp50": {
+   "main-s4": 0.939
+  },
+  "blur1": {
+   "main-s4": 0.992
+  },
+  "noise02": {
+   "main-s4": 0.973
+  },
+  "resize05": {
+   "main-s4": 0.967
+  },
+  "plat_instagram": {
+   "main-s4": 0.917
+  },
+  "plat_twitter": {
+   "main-s4": 0.935
+  },
+  "plat_whatsapp": {
+   "main-s4": 0.933
+  },
+  "plat_facebook": {
+   "main-s4": 0.929
+  },
+  "plat_telegram": {
+   "main-s4": 0.91
+  },
+  "vae_seen": {
+   "main-s4": 0.219
+  },
+  "vae_sdxl": {
+   "main-s4": 0.246
+  },
+  "vae_ema": {
+   "main-s4": 0.204
+  },
+  "taesd": {
+   "main-s4": 0.062
+  },
+  "bmshj_q3": {
+   "main-s4": 0.112
+  },
+  "bmshj_q1": {
+   "main-s4": 0.0
+  },
+  "cheng_q3": {
+   "main-s4": 0.233
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s4": 0.242
+  },
+  "comp_instagram_bmshj3": {
+   "main-s4": 0.583
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s4": 0.253
+  },
+  "diff_025": {
+   "main-s4": 0.138
+  },
+  "diff_050": {
+   "main-s4": 0.0
+  },
+  "tm_remover": {
+   "main-s4": 0.981
+  },
+  "adapt_32": {
+   "main-s4": 0.0
+  },
+  "adapt_38": {
+   "main-s4": 0.001
+  }
+ },
+ "coco/control-s4": {
+  "clean": {
+   "main-s4": 1.0
+  },
+  "jpeg90": {
+   "main-s4": 1.0
+  },
+  "jpeg70": {
+   "main-s4": 0.998
+  },
+  "jpeg50": {
+   "main-s4": 0.997
+  },
+  "jpeg30": {
+   "main-s4": 0.997
+  },
+  "webp50": {
+   "main-s4": 0.999
+  },
+  "blur1": {
+   "main-s4": 1.0
+  },
+  "noise02": {
+   "main-s4": 1.0
+  },
+  "resize05": {
+   "main-s4": 0.997
+  },
+  "plat_instagram": {
+   "main-s4": 1.0
+  },
+  "plat_twitter": {
+   "main-s4": 1.0
+  },
+  "plat_whatsapp": {
+   "main-s4": 1.0
+  },
+  "plat_facebook": {
+   "main-s4": 1.0
+  },
+  "plat_telegram": {
+   "main-s4": 1.0
+  },
+  "vae_seen": {
+   "main-s4": 0.017
+  },
+  "vae_sdxl": {
+   "main-s4": 0.057
+  },
+  "vae_ema": {
+   "main-s4": 0.013
+  },
+  "taesd": {
+   "main-s4": 0.0
+  },
+  "bmshj_q3": {
+   "main-s4": 0.0
+  },
+  "bmshj_q1": {
+   "main-s4": 0.0
+  },
+  "cheng_q3": {
+   "main-s4": 0.004
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s4": 0.051
+  },
+  "comp_instagram_bmshj3": {
+   "main-s4": 0.337
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s4": 0.073
+  },
+  "diff_025": {
+   "main-s4": 0.209
+  },
+  "diff_050": {
+   "main-s4": 0.0
+  },
+  "tm_remover": {
+   "main-s4": 1.0
+  },
+  "adapt_32": {
+   "main-s4": 0.007
+  },
+  "adapt_38": {
+   "main-s4": 0.306
+  }
+ },
+ "div2k/advprov-s4": {
+  "clean": {
+   "main-s4": 0.977
+  },
+  "jpeg90": {
+   "main-s4": 0.947
+  },
+  "jpeg70": {
+   "main-s4": 0.939
+  },
+  "jpeg50": {
+   "main-s4": 0.934
+  },
+  "jpeg30": {
+   "main-s4": 0.926
+  },
+  "webp50": {
+   "main-s4": 0.946
+  },
+  "blur1": {
+   "main-s4": 0.984
+  },
+  "noise02": {
+   "main-s4": 0.972
+  },
+  "resize05": {
+   "main-s4": 0.971
+  },
+  "plat_instagram": {
+   "main-s4": 0.926
+  },
+  "plat_twitter": {
+   "main-s4": 0.941
+  },
+  "plat_whatsapp": {
+   "main-s4": 0.941
+  },
+  "plat_facebook": {
+   "main-s4": 0.94
+  },
+  "plat_telegram": {
+   "main-s4": 0.934
+  },
+  "vae_seen": {
+   "main-s4": 0.607
+  },
+  "vae_sdxl": {
+   "main-s4": 0.606
+  },
+  "vae_ema": {
+   "main-s4": 0.586
+  },
+  "taesd": {
+   "main-s4": 0.363
+  },
+  "bmshj_q3": {
+   "main-s4": 0.324
+  },
+  "bmshj_q1": {
+   "main-s4": 0.0
+  },
+  "cheng_q3": {
+   "main-s4": 0.343
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s4": 0.607
+  },
+  "comp_instagram_bmshj3": {
+   "main-s4": 0.746
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s4": 0.619
+  }
+ },
+ "div2k/control-s4": {
+  "clean": {
+   "main-s4": 1.0
+  },
+  "jpeg90": {
+   "main-s4": 1.0
+  },
+  "jpeg70": {
+   "main-s4": 0.999
+  },
+  "jpeg50": {
+   "main-s4": 0.997
+  },
+  "jpeg30": {
+   "main-s4": 0.995
+  },
+  "webp50": {
+   "main-s4": 0.995
+  },
+  "blur1": {
+   "main-s4": 1.0
+  },
+  "noise02": {
+   "main-s4": 1.0
+  },
+  "resize05": {
+   "main-s4": 0.991
+  },
+  "plat_instagram": {
+   "main-s4": 1.0
+  },
+  "plat_twitter": {
+   "main-s4": 1.0
+  },
+  "plat_whatsapp": {
+   "main-s4": 0.999
+  },
+  "plat_facebook": {
+   "main-s4": 1.0
+  },
+  "plat_telegram": {
+   "main-s4": 1.0
+  },
+  "vae_seen": {
+   "main-s4": 0.259
+  },
+  "vae_sdxl": {
+   "main-s4": 0.37
+  },
+  "vae_ema": {
+   "main-s4": 0.244
+  },
+  "taesd": {
+   "main-s4": 0.012
+  },
+  "bmshj_q3": {
+   "main-s4": 0.002
+  },
+  "bmshj_q1": {
+   "main-s4": 0.0
+  },
+  "cheng_q3": {
+   "main-s4": 0.017
+  },
+  "comp_sdxl_whatsapp": {
+   "main-s4": 0.359
+  },
+  "comp_instagram_bmshj3": {
+   "main-s4": 0.532
+  },
+  "comp_whatsapp_vae_sdxl": {
+   "main-s4": 0.398
+  }
+ }
+}
